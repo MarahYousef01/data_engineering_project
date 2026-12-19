@@ -1,0 +1,21 @@
+table,column,type,key,nullable
+products,product_id,String,PK,No
+products,product_category_name,String,,Yes
+products,product_name_lenght,Integer,,Yes
+products,product_description_lenght,Integer,,Yes
+products,product_photos_qty,Integer,,Yes
+products,product_weight_g,Integer,,Yes
+products,product_length_cm,Integer,,Yes
+products,product_height_cm,Integer,,Yes
+products,product_width_cm,Integer,,Yes
+sellers,seller_id,String,PK,No
+sellers,seller_zip_code_prefix,String,,No
+sellers,seller_city,String,,No
+sellers,seller_state,String,,No
+order_items,order_id,String,PK,No
+order_items,order_item_id,Integer,PK,No
+order_items,product_id,String,FK,No
+order_items,seller_id,String,FK,No
+order_items,shipping_limit_date,String (ISO timestamp),,No
+order_items,price,Double,,No
+order_items,freight_value,Double,,No

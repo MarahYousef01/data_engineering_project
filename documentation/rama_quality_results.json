@@ -1,0 +1,57 @@
+{
+  "products": {
+    "original_rows": 32951,
+    "columns": 9,
+    "clean_rows": 32951,
+    "rejected_rows": 0,
+    "missing_by_column": {
+      "product_id": 0,
+      "product_category_name": 610,
+      "product_name_lenght": 610,
+      "product_description_lenght": 610,
+      "product_photos_qty": 610,
+      "product_weight_g": 2,
+      "product_length_cm": 2,
+      "product_height_cm": 2,
+      "product_width_cm": 2
+    },
+    "duplicate_keys": 0
+  },
+  "sellers": {
+    "original_rows": 3095,
+    "columns": 4,
+    "clean_rows": 3095,
+    "rejected_rows": 0,
+    "missing_by_column": {
+      "seller_id": 0,
+      "seller_zip_code_prefix": 0,
+      "seller_city": 0,
+      "seller_state": 0
+    },
+    "duplicate_keys": 0
+  },
+  "order_items": {
+    "original_rows": 112650,
+    "columns": 7,
+    "clean_rows": 112650,
+    "rejected_rows": 0,
+    "missing_by_column": {
+      "order_id": 0,
+      "order_item_id": 0,
+      "product_id": 0,
+      "seller_id": 0,
+      "shipping_limit_date": 0,
+      "price": 0,
+      "freight_value": 0
+    },
+    "duplicate_keys": 0
+  },
+  "fact": {
+    "rows": 112639,
+    "columns": 25,
+    "missing_product": 0,
+    "missing_seller": 0,
+    "missing_clean_order": 11,
+    "grain": "one order item, composite key order_id + order_item_id"
+  }
+}
