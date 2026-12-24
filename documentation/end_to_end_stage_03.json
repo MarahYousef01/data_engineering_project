@@ -1,0 +1,177 @@
+{
+  "stage": "03_Products_Sellers_Items",
+  "execution": "Manual KNIME Execute all in isolated test folder; freshly generated outputs independently compared to existing exports",
+  "status": "PASS",
+  "files": [
+    {
+      "file": "cleaned/products_clean.csv",
+      "rows": 32951,
+      "expected": 32951,
+      "cols": 9,
+      "unique_key": true,
+      "matching_keys": 32951,
+      "byte_identical": true,
+      "column_mismatch_counts": {
+        "product_category_name": 0,
+        "product_name_lenght": 0,
+        "product_description_lenght": 0,
+        "product_photos_qty": 0,
+        "product_weight_g": 0,
+        "product_length_cm": 0,
+        "product_height_cm": 0,
+        "product_width_cm": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "cleaned/sellers_clean.csv",
+      "rows": 3095,
+      "expected": 3095,
+      "cols": 4,
+      "unique_key": true,
+      "matching_keys": 3095,
+      "byte_identical": true,
+      "column_mismatch_counts": {
+        "seller_zip_code_prefix": 0,
+        "seller_city": 0,
+        "seller_state": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "cleaned/order_items_clean.csv",
+      "rows": 112650,
+      "expected": 112650,
+      "cols": 7,
+      "unique_key": true,
+      "matching_keys": 112650,
+      "byte_identical": true,
+      "column_mismatch_counts": {
+        "product_id": 0,
+        "seller_id": 0,
+        "shipping_limit_date": 0,
+        "price": 0,
+        "freight_value": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "curated/fact_order_items.csv",
+      "rows": 112639,
+      "expected": 112639,
+      "cols": 25,
+      "unique_key": true,
+      "matching_keys": 112639,
+      "byte_identical": true,
+      "column_mismatch_counts": {
+        "product_id": 0,
+        "seller_id": 0,
+        "shipping_limit_date": 0,
+        "price": 0,
+        "freight_value": 0,
+        "product_category_name": 0,
+        "product_name_lenght": 0,
+        "product_description_lenght": 0,
+        "product_photos_qty": 0,
+        "product_weight_g": 0,
+        "product_length_cm": 0,
+        "product_height_cm": 0,
+        "product_width_cm": 0,
+        "seller_zip_code_prefix": 0,
+        "seller_city": 0,
+        "seller_state": 0,
+        "customer_id": 0,
+        "order_status": 0,
+        "order_purchase_timestamp": 0,
+        "order_approved_at": 0,
+        "order_delivered_carrier_date": 0,
+        "order_delivered_customer_date": 0,
+        "order_estimated_delivery_date": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "bad_records/items_missing_clean_order.csv",
+      "rows": 11,
+      "expected": 11,
+      "cols": 18,
+      "unique_key": true,
+      "matching_keys": 11,
+      "byte_identical": true,
+      "column_mismatch_counts": {
+        "product_id": 0,
+        "seller_id": 0,
+        "shipping_limit_date": 0,
+        "price": 0,
+        "freight_value": 0,
+        "product_category_name": 0,
+        "product_name_lenght": 0,
+        "product_description_lenght": 0,
+        "product_photos_qty": 0,
+        "product_weight_g": 0,
+        "product_length_cm": 0,
+        "product_height_cm": 0,
+        "product_width_cm": 0,
+        "seller_zip_code_prefix": 0,
+        "seller_city": 0,
+        "seller_state": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "bad_records/items_missing_product.csv",
+      "rows": 0,
+      "expected": 0,
+      "cols": 7,
+      "unique_key": true,
+      "matching_keys": 0,
+      "byte_identical": true,
+      "column_mismatch_counts": {},
+      "status": "PASS"
+    },
+    {
+      "file": "bad_records/items_missing_seller.csv",
+      "rows": 0,
+      "expected": 0,
+      "cols": 15,
+      "unique_key": true,
+      "matching_keys": 0,
+      "byte_identical": true,
+      "column_mismatch_counts": {},
+      "status": "PASS"
+    },
+    {
+      "file": "bad_records/order_items_bad.csv",
+      "rows": 0,
+      "expected": 0,
+      "cols": 7,
+      "unique_key": true,
+      "matching_keys": 0,
+      "byte_identical": true,
+      "column_mismatch_counts": {},
+      "status": "PASS"
+    },
+    {
+      "file": "bad_records/products_bad.csv",
+      "rows": 0,
+      "expected": 0,
+      "cols": 9,
+      "unique_key": true,
+      "matching_keys": 0,
+      "byte_identical": true,
+      "column_mismatch_counts": {},
+      "status": "PASS"
+    },
+    {
+      "file": "bad_records/sellers_bad.csv",
+      "rows": 0,
+      "expected": 0,
+      "cols": 4,
+      "unique_key": true,
+      "matching_keys": 0,
+      "byte_identical": true,
+      "column_mismatch_counts": {},
+      "status": "PASS"
+    }
+  ]
+}

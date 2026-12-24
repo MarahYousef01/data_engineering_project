@@ -1,0 +1,49 @@
+{
+  "method": "Actual manual KNIME execution stages 01 to 04 in order, fresh output directory; independent value and key comparisons",
+  "overall_status": "PASS",
+  "stages": [
+    {
+      "stage": "01_Orders_Customers",
+      "status": "PASS",
+      "report": "end_to_end_stage_01.json"
+    },
+    {
+      "stage": "02_Supporting_Data",
+      "status": "PASS",
+      "report": "end_to_end_stage_02.json"
+    },
+    {
+      "stage": "03_Products_Sellers_Items",
+      "status": "PASS",
+      "report": "end_to_end_stage_03.json"
+    },
+    {
+      "stage": "04_Final_Integration",
+      "status": "PASS",
+      "report": "end_to_end_stage_04.json"
+    }
+  ],
+  "foreign_key_orphans": {
+    "customer_id": 0,
+    "product_id": 0,
+    "seller_id": 0
+  },
+  "limitations": "Tested on Rama computer only, generated local copies use absolute paths derived from the project-relative manifest; separate PC and native relative path testing not performed. Batch execution unavailable.",
+  "analytics_retest": {
+    "status": "PASS",
+    "sql_queries": 5,
+    "all_results_unchanged": true,
+    "sqlite_integrity": "ok",
+    "foreign_key_check": "no violations",
+    "fact_rows": 112639,
+    "item_revenue_brl": 13590184.92,
+    "freight_brl": 2251748.32,
+    "dashboard_regenerated": true,
+    "benchmark_report": "end_to_end_performance_retest.json",
+    "benchmark_median_ms": {
+      "source_joins": 2176.071,
+      "existing_wide_fact": 321.004,
+      "star_schema": 2232.11
+    }
+  }
+}

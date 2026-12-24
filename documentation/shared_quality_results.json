@@ -1,0 +1,156 @@
+{
+  "method": "Independent Python checks of existing exports, not new KNIME execution",
+  "rules": [
+    {
+      "rule_id": "M1",
+      "owner": "Marah",
+      "table": "orders",
+      "check": "Order ID is required and unique",
+      "invalid_clean_rows": 0,
+      "status": "PASS",
+      "evidence": "data/bad_records/quality_M1_order_id.csv"
+    },
+    {
+      "rule_id": "M2",
+      "owner": "Marah",
+      "table": "orders",
+      "check": "Every order references an existing customer",
+      "invalid_clean_rows": 0,
+      "status": "PASS",
+      "evidence": "data/bad_records/quality_M2_order_customer.csv"
+    },
+    {
+      "rule_id": "M3",
+      "owner": "Marah",
+      "table": "reviews",
+      "check": "Review score is an integer from 1 to 5",
+      "invalid_clean_rows": 0,
+      "status": "PASS",
+      "evidence": "data/bad_records/quality_M3_review_score.csv"
+    },
+    {
+      "rule_id": "R1",
+      "owner": "Rama",
+      "table": "products",
+      "check": "Product ID is required and unique",
+      "invalid_clean_rows": 0,
+      "status": "PASS",
+      "evidence": "data/bad_records/quality_R1_product_id.csv"
+    },
+    {
+      "rule_id": "R2",
+      "owner": "Rama",
+      "table": "sellers",
+      "check": "Required seller/location fields; unique seller ID; ZIP 0..99999",
+      "invalid_clean_rows": 0,
+      "status": "PASS",
+      "evidence": "data/bad_records/quality_R2_seller.csv"
+    },
+    {
+      "rule_id": "R3",
+      "owner": "Rama",
+      "table": "order_items",
+      "check": "Required fields; unique order/item key; positive item number and price; nonnegative freight",
+      "invalid_clean_rows": 0,
+      "status": "PASS",
+      "evidence": "data/bad_records/quality_R3_order_item.csv"
+    },
+    {
+      "rule_id": "I1",
+      "owner": "Ibrahim",
+      "table": "geolocation",
+      "check": "Unique required ZIP; valid coordinates within workflow bounds: latitude [-34,6], longitude [-74,-34]",
+      "invalid_clean_rows": 0,
+      "status": "PASS",
+      "evidence": "data/bad_records/quality_I1_geolocation.csv"
+    },
+    {
+      "rule_id": "I2",
+      "owner": "Ibrahim",
+      "table": "category_translation",
+      "check": "Unique Portuguese category and nonmissing translation",
+      "invalid_clean_rows": 0,
+      "status": "PASS",
+      "evidence": "data/bad_records/quality_I2_translation.csv"
+    }
+  ],
+  "raw_exclusions": {
+    "orders_removed_during_cleaning.csv": 15,
+    "payments_removed_during_cleaning.csv": 3,
+    "reviews_duplicate_ids_removed.csv": 814,
+    "geolocation_exact_duplicates.csv": 261831,
+    "geolocation_invalid_coordinates.csv": 33,
+    "category_translation_rejected.csv": 0
+  },
+  "unmapped_nonempty_product_category_rows": 13,
+  "review_date_comparison": {
+    "matched_rows": 98410,
+    "mismatches": {
+      "review_creation_date": 0,
+      "review_answer_timestamp": 0
+    }
+  },
+  "all_eight_rules_pass": true,
+  "source_counts": [
+    {
+      "table": "orders",
+      "raw_rows": 99441,
+      "clean_rows": 99426,
+      "clean_file": "orders_clean.csv"
+    },
+    {
+      "table": "customers",
+      "raw_rows": 99441,
+      "clean_rows": 99441,
+      "clean_file": "customer_clean.csv"
+    },
+    {
+      "table": "reviews",
+      "raw_rows": 99224,
+      "clean_rows": 98410,
+      "clean_file": "reviews_clean.csv"
+    },
+    {
+      "table": "payments",
+      "raw_rows": 103886,
+      "clean_rows": 103883,
+      "clean_file": "payments_clean.csv"
+    },
+    {
+      "table": "products",
+      "raw_rows": 32951,
+      "clean_rows": 32951,
+      "clean_file": "products_clean.csv"
+    },
+    {
+      "table": "sellers",
+      "raw_rows": 3095,
+      "clean_rows": 3095,
+      "clean_file": "sellers_clean.csv"
+    },
+    {
+      "table": "order_items",
+      "raw_rows": 112650,
+      "clean_rows": 112650,
+      "clean_file": "order_items_clean.csv"
+    },
+    {
+      "table": "geolocation",
+      "raw_rows": 1000163,
+      "clean_rows": 19010,
+      "clean_file": "geolocation_cleaned.csv"
+    },
+    {
+      "table": "category_translation",
+      "raw_rows": 71,
+      "clean_rows": 71,
+      "clean_file": "product_category_name_translation_cleaned.csv"
+    },
+    {
+      "table": "brazil_states",
+      "raw_rows": "",
+      "clean_rows": 27,
+      "clean_file": "brazil_states.csv"
+    }
+  ]
+}

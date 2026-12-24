@@ -1,0 +1,57 @@
+table,column,logical_type,key,missing_clean_rows,description
+orders,order_id,String identifier,PK component,0,order id
+orders,customer_id,String identifier,FK,0,customer id
+orders,order_status,String,,0,order status
+orders,order_purchase_timestamp,Date/DateTime,,0,order purchase timestamp
+orders,order_approved_at,Date/DateTime,,155,order approved at
+orders,order_delivered_carrier_date,Date/DateTime,,1775,order delivered carrier date
+orders,order_delivered_customer_date,Date/DateTime,,2950,order delivered customer date
+orders,order_estimated_delivery_date,Date/DateTime,,0,order estimated delivery date
+customers,customer_id,String identifier,PK component,0,customer id
+customers,customer_unique_id,String identifier,,0,customer unique id
+customers,customer_zip_code_prefix,ZIP identifier (string),,0,customer zip code prefix
+customers,customer_city,String,,0,customer city
+customers,customer_state,String,,0,customer state
+reviews,review_id,String identifier,PK component,0,review id
+reviews,order_id,String identifier,FK,0,order id
+reviews,review_score,Integer,,0,review score
+reviews,review_comment_title,String,,86893,review comment title
+reviews,review_comment_message,String,,57769,review comment message
+reviews,review_creation_date,Date/DateTime,,0,review creation date
+reviews,review_answer_timestamp,Date/DateTime,,0,review answer timestamp
+payments,order_id,String identifier,PK component,0,order id
+payments,payment_sequential,Integer,PK component,0,payment sequential
+payments,payment_type,String,,0,payment type
+payments,payment_installments,Integer,,0,payment installments
+payments,payment_value,Decimal,,0,payment value
+products,product_id,String identifier,PK component,0,product id
+products,product_category_name,String,,610,product category name
+products,product_name_lenght,Integer,,610,product name lenght
+products,product_description_lenght,Integer,,610,product description lenght
+products,product_photos_qty,Integer,,610,product photos qty
+products,product_weight_g,Integer,,2,product weight g
+products,product_length_cm,Integer,,2,product length cm
+products,product_height_cm,Integer,,2,product height cm
+products,product_width_cm,Integer,,2,product width cm
+sellers,seller_id,String identifier,PK component,0,seller id
+sellers,seller_zip_code_prefix,ZIP identifier (string),,0,seller zip code prefix
+sellers,seller_city,String,,0,seller city
+sellers,seller_state,String,,0,seller state
+order_items,order_id,String identifier,PK component,0,order id
+order_items,order_item_id,Integer,PK component,0,order item id
+order_items,product_id,String identifier,FK,0,product id
+order_items,seller_id,String identifier,FK,0,seller id
+order_items,shipping_limit_date,Date/DateTime,,0,shipping limit date
+order_items,price,Decimal,,0,price
+order_items,freight_value,Decimal,,0,freight value
+geolocation,geolocation_zip_code_prefix,ZIP identifier (string),PK component,0,geolocation zip code prefix
+geolocation,geolocation_lat,Decimal,,0,geolocation lat
+geolocation,geolocation_lng,Decimal,,0,geolocation lng
+geolocation,geolocation_city,String,,0,geolocation city
+geolocation,geolocation_state,String,,0,geolocation state
+category_translation,product_category_name,String,PK component,0,product category name
+category_translation,product_category_name_english,String,,0,product category name english
+brazil_states,state_id,Integer,,0,state id
+brazil_states,state_code,String,PK component,0,state code
+brazil_states,state_name,String,,0,state name
+brazil_states,region_name,String,,0,region name
