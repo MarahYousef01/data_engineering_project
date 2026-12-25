@@ -1,0 +1,50 @@
+{
+  "stage": "02_Supporting_Data",
+  "execution": "Manual KNIME Execute all in isolated test folder; actual freshly generated CSVs compared to existing validated exports. JSON API branch produced 27 state records.",
+  "status": "PASS",
+  "files": [
+    {
+      "file": "brazil_states.csv",
+      "rows": 27,
+      "expected": 27,
+      "unique_nonempty_key": true,
+      "matching_keys": 27,
+      "byte_identical": true,
+      "column_mismatch_counts": {
+        "state_id": 0,
+        "state_name": 0,
+        "region_name": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "geolocation_cleaned.csv",
+      "rows": 19010,
+      "expected": 19010,
+      "unique_nonempty_key": true,
+      "matching_keys": 19010,
+      "byte_identical": true,
+      "column_mismatch_counts": {
+        "geolocation_lat": 0,
+        "geolocation_lng": 0,
+        "geolocation_city": 0,
+        "geolocation_state": 0
+      },
+      "invalid_coordinates": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "product_category_name_translation_cleaned.csv",
+      "rows": 71,
+      "expected": 71,
+      "unique_nonempty_key": true,
+      "matching_keys": 71,
+      "byte_identical": true,
+      "column_mismatch_counts": {
+        "product_category_name_english": 0
+      },
+      "missing_translations": 0,
+      "status": "PASS"
+    }
+  ]
+}

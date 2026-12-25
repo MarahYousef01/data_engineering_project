@@ -1,0 +1,76 @@
+{
+  "execution": "Manual KNIME Execute all in isolated test folder; outputs independently compared to prior validated exports",
+  "stage": "01_Orders_Customers",
+  "status": "PASS",
+  "normalization": "Review text newline CRLF/LF and ISO timestamp formatting only; all values equivalent. Legacy unmatched file represents customers without clean orders.",
+  "files": [
+    {
+      "file": "customer_clean.csv",
+      "rows": 99441,
+      "expected": 99441,
+      "matched_keys": 99441,
+      "column_mismatches": {
+        "customer_unique_id": 0,
+        "customer_zip_code_prefix": 0,
+        "customer_city": 0,
+        "customer_state": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "orders_clean.csv",
+      "rows": 99426,
+      "expected": 99426,
+      "matched_keys": 99426,
+      "column_mismatches": {
+        "customer_id": 0,
+        "order_status": 0,
+        "order_purchase_timestamp": 0,
+        "order_approved_at": 0,
+        "order_delivered_carrier_date": 0,
+        "order_delivered_customer_date": 0,
+        "order_estimated_delivery_date": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "payments_clean.csv",
+      "rows": 103883,
+      "expected": 103883,
+      "matched_keys": 103883,
+      "column_mismatches": {
+        "payment_type": 0,
+        "payment_installments": 0,
+        "payment_value": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "reviews_clean.csv",
+      "rows": 98410,
+      "expected": 98410,
+      "matched_keys": 98410,
+      "column_mismatches": {
+        "review_score": 0,
+        "review_comment_title": 0,
+        "review_comment_message": 0,
+        "review_creation_date": 0,
+        "review_answer_timestamp": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "orders_without_matching_customers.csv",
+      "rows": 15,
+      "expected": 15,
+      "matched_keys": 15,
+      "column_mismatches": {
+        "customer_unique_id": 0,
+        "customer_zip_code_prefix": 0,
+        "customer_city": 0,
+        "customer_state": 0
+      },
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "rows": 98410,
+  "restored_counts": {
+    "review_creation_date": 98410,
+    "review_answer_timestamp": 98410
+  },
+  "non_date_fields_changed": 0,
+  "key_pair_unique": true,
+  "raw_timestamp_match": true,
+  "native_comparison": "Previously executed native pipeline with identical raw SHA256; isolated re-test pending",
+  "original_archive_files_changed": [
+    "data_eng_project/CSV Reader (#13)/settings.xml",
+    "data_eng_project/CSV Writer (#16)/settings.xml",
+    "data_eng_project/data/cleaned/reviews_clean.csv",
+    "data_eng_project/Duplicate Row Filter (#15)/settings.xml",
+    "data_eng_project/String to Date_Time (#14)/settings.xml"
+  ]
+}

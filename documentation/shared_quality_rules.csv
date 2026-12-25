@@ -1,0 +1,9 @@
+rule_id,owner,table,check,invalid_clean_rows,status,evidence
+M1,Marah,orders,Order ID is required and unique,0,PASS,data/bad_records/quality_M1_order_id.csv
+M2,Marah,orders,Every order references an existing customer,0,PASS,data/bad_records/quality_M2_order_customer.csv
+M3,Marah,reviews,Review score is an integer from 1 to 5,0,PASS,data/bad_records/quality_M3_review_score.csv
+R1,Rama,products,Product ID is required and unique,0,PASS,data/bad_records/quality_R1_product_id.csv
+R2,Rama,sellers,Required seller/location fields; unique seller ID; ZIP 0..99999,0,PASS,data/bad_records/quality_R2_seller.csv
+R3,Rama,order_items,Required fields; unique order/item key; positive item number and price; nonnegative freight,0,PASS,data/bad_records/quality_R3_order_item.csv
+I1,Ibrahim,geolocation,"Unique required ZIP; valid coordinates within workflow bounds: latitude [-34,6], longitude [-74,-34]",0,PASS,data/bad_records/quality_I1_geolocation.csv
+I2,Ibrahim,category_translation,Unique Portuguese category and nonmissing translation,0,PASS,data/bad_records/quality_I2_translation.csv

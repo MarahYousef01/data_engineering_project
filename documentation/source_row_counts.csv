@@ -1,0 +1,11 @@
+table,raw_rows,clean_rows,clean_file
+orders,99441,99426,orders_clean.csv
+customers,99441,99441,customer_clean.csv
+reviews,99224,98410,reviews_clean.csv
+payments,103886,103883,payments_clean.csv
+products,32951,32951,products_clean.csv
+sellers,3095,3095,sellers_clean.csv
+order_items,112650,112650,order_items_clean.csv
+geolocation,1000163,19010,geolocation_cleaned.csv
+category_translation,71,71,product_category_name_translation_cleaned.csv
+brazil_states,,27,brazil_states.csv

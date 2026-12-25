@@ -1,0 +1,63 @@
+{
+  "integration_status": "PASS",
+  "rows": {
+    "fact_original": 112639,
+    "fact_sales": 112639,
+    "dim_customer": 99441,
+    "dim_product": 32951,
+    "dim_seller": 3095
+  },
+  "checks_zero_expected": {
+    "fact_duplicate_keys": 0,
+    "fact_missing_keys": 0,
+    "fact_changed_values": {},
+    "customer_duplicate_keys": 0,
+    "customer_missing_keys": 0,
+    "customer_unmatched_fact": 0,
+    "customer_changed_base_attributes": {},
+    "customer_enrichment_differences": {},
+    "product_duplicate_keys": 0,
+    "product_missing_keys": 0,
+    "product_unmatched_fact": 0,
+    "product_changed_base_attributes": {},
+    "product_enrichment_differences": {},
+    "seller_duplicate_keys": 0,
+    "seller_missing_keys": 0,
+    "seller_unmatched_fact": 0,
+    "seller_changed_base_attributes": {},
+    "seller_enrichment_differences": {},
+    "fact_count_difference": 0,
+    "fact_nonpositive_price_or_negative_freight": 0
+  },
+  "optional_missing_dimension_attributes": {
+    "customer": {
+      "geolocation_lat": 279,
+      "geolocation_lng": 279
+    },
+    "product": {
+      "product_category_name": 610,
+      "product_name_lenght": 610,
+      "product_description_lenght": 610,
+      "product_photos_qty": 610,
+      "product_weight_g": 2,
+      "product_length_cm": 2,
+      "product_height_cm": 2,
+      "product_width_cm": 2,
+      "product_category_name_english": 623
+    },
+    "seller": {
+      "geolocation_lat": 7,
+      "geolocation_lng": 7
+    }
+  },
+  "source_issue_separate_from_integration": {
+    "review_creation_date_missing": 0,
+    "review_answer_timestamp_missing": 0,
+    "review_total_rows": 98410,
+    "repair_validation": "review_date_fix_results.json"
+  },
+  "fact_measure_totals": {
+    "item_revenue_brl": 13590184.92,
+    "freight_brl": 2251748.32
+  }
+}

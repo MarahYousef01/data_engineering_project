@@ -1,0 +1,5 @@
+warehouse/*.sqlite
+warehouse/*.sqlite-journal
+warehouse/*.sqlite-wal
+warehouse/*.sqlite-shm
+scripts/__pycache__/

@@ -1,0 +1,88 @@
+{
+  "stage": "04_Final_Integration",
+  "execution": "Manual KNIME Execute all in isolated test folder; fresh curated outputs compared to earlier validated exports",
+  "status": "PASS",
+  "files": [
+    {
+      "file": "fact_sales.csv",
+      "rows": 112639,
+      "expected": 112639,
+      "unique_nonempty_key": true,
+      "matched_keys": 112639,
+      "byte_identical": true,
+      "column_mismatches": {
+        "product_id": 0,
+        "seller_id": 0,
+        "shipping_limit_date": 0,
+        "price": 0,
+        "freight_value": 0,
+        "customer_id": 0,
+        "order_status": 0,
+        "order_purchase_timestamp": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "dim_customer.csv",
+      "rows": 99441,
+      "expected": 99441,
+      "unique_nonempty_key": true,
+      "matched_keys": 99441,
+      "byte_identical": true,
+      "column_mismatches": {
+        "customer_unique_id": 0,
+        "customer_zip_code_prefix": 0,
+        "customer_city": 0,
+        "customer_state": 0,
+        "state_name": 0,
+        "region_name": 0,
+        "geolocation_lat": 0,
+        "geolocation_lng": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "dim_product.csv",
+      "rows": 32951,
+      "expected": 32951,
+      "unique_nonempty_key": true,
+      "matched_keys": 32951,
+      "byte_identical": true,
+      "column_mismatches": {
+        "product_category_name": 0,
+        "product_name_lenght": 0,
+        "product_description_lenght": 0,
+        "product_photos_qty": 0,
+        "product_weight_g": 0,
+        "product_length_cm": 0,
+        "product_height_cm": 0,
+        "product_width_cm": 0,
+        "product_category_name_english": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "file": "dim_seller.csv",
+      "rows": 3095,
+      "expected": 3095,
+      "unique_nonempty_key": true,
+      "matched_keys": 3095,
+      "byte_identical": true,
+      "column_mismatches": {
+        "seller_zip_code_prefix": 0,
+        "seller_city": 0,
+        "seller_state": 0,
+        "state_name": 0,
+        "region_name": 0,
+        "geolocation_lat": 0,
+        "geolocation_lng": 0
+      },
+      "status": "PASS"
+    }
+  ],
+  "foreign_key_orphans": {
+    "customer_id": 0,
+    "product_id": 0,
+    "seller_id": 0
+  }
+}

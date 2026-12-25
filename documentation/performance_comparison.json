@@ -1,0 +1,38 @@
+{
+  "method": "Same 74-or-fewer category result rows, identical SQL semantics; seven warm, rotating runs on the local SQLite database; excludes load/index time. No speedup assumed.",
+  "result_row_count": 74,
+  "median_ms": {
+    "source_joins": 2167.459,
+    "existing_wide_fact": 300.649,
+    "star_schema": 1916.819
+  },
+  "runs_ms": {
+    "source_joins": [
+      2323.107,
+      1976.484,
+      2167.459,
+      2316.098,
+      2069.467,
+      2249.543,
+      2071.964
+    ],
+    "existing_wide_fact": [
+      274.638,
+      273.515,
+      307.654,
+      300.649,
+      325.093,
+      361.228,
+      292.572
+    ],
+    "star_schema": [
+      1938.035,
+      1679.332,
+      1861.882,
+      2072.524,
+      2119.315,
+      1882.361,
+      1916.819
+    ]
+  }
+}
