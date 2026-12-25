@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "baseline": {
+    "rendered": "yes",
+    "items": "112639",
+    "revenue": "1359018492",
+    "orders": "98656"
+  },
+  "year_region_filter": {
+    "rendered": "yes",
+    "items": "34267",
+    "revenue": "396136931",
+    "orders": "29996"
+  },
+  "category_filter": {
+    "rendered": "yes",
+    "items": "2323",
+    "revenue": "28460543",
+    "orders": "2148"
+  },
+  "mobile": {
+    "viewport": 390,
+    "scroll": 390
+  },
+  "sql_tables": 5,
+  "javascript_errors": []
+}

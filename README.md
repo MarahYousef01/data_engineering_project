@@ -265,3 +265,9 @@ Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 - Actual report screenshots: [quality](screenshots/quality_report.png) and [dashboard](screenshots/dashboard.png). These document existing results, not fresh workflow-node execution.
 
 - Fresh analytics retest: PASS. All five SQL queries produced exactly the same results from the new isolated KNIME outputs; SQLite integrity and foreign-key checks passed, and the dashboard was regenerated. The repeated performance test returned identical category results (74 groups); median times: source joins 2176.071 ms, wide fact 321.004 ms, star schema 2232.110 ms. The star was slightly slower than source joins in this retest, demonstrating timing variability. Both measured tests are retained; see documentation/end_to_end_performance_retest.json.
+
+### Interactive dashboard
+
+Open dashboard/index.html locally in a browser (no internet required). The Overview filters by purchase year, customer region, and product category. It uses fact_sales at item grain; unique orders and reviews are deduplicated at order level for the selected items. The SQL results tab preserves the five unfiltered, verified SQL outputs, including queries over all cleaned orders.
+
+Rebuild just the dashboard: python scripts/build_dashboard.py. Running scripts/build_warehouse.py also generates the new dashboard. The design and filter interactions were tested on desktop and mobile; see documentation/dashboard_validation.json.
